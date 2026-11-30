@@ -113,7 +113,6 @@ The interactive Streamlit dashboard is organized into five major sections:
 
 ## 📁 Project Structure
 
-```text
 TeleChurn-Analytics/
 │
 ├── dashboard/
@@ -126,6 +125,12 @@ TeleChurn-Analytics/
 │       ├── telecom_data_dictionary.csv
 │       └── telecom_zipcode_population.csv
 │
+├── images/
+│   ├── Dashboard-overview.png
+│   ├── Customer-intelligence.png
+│   ├── Model Intelligence.png
+│   └── Batch Prediction.png
+│
 ├── models/
 │   └── telechurn_gradient_boosting_pipeline.joblib
 │
@@ -134,9 +139,9 @@ TeleChurn-Analytics/
 │   └── 02_preprocessing.ipynb
 │
 ├── requirements.txt
-├── .gitignore
-└── README.md
-```
+└── .gitignore
+```text
+
 
 ## ⚙️ Run the Project Locally
 
