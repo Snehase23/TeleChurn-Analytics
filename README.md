@@ -216,3 +216,17 @@ Computer Science Engineering | Machine Learning | Data Science | Python
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and live dashboard.
+
+## Dashboard Preview
+
+### Executive Overview
+![Dashboard Overview](images/Dashboard-overview.png)
+
+### Customer Intelligence
+![Customer Intelligence](images/Customer-intelligence.png)
+
+### Model Intelligence
+![Model Intelligence](images/Model%20Intelligence.png)
+
+### Batch Prediction
+![Batch Prediction](images/Batch%20Prediction.png)
