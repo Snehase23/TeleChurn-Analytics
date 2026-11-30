@@ -209,7 +209,7 @@ The model serves as a decision-support tool and should be combined with business
 
 ## 👩‍💻 Author
 
-**Sneha**
+**Sneha S E**
 
 Computer Science Engineering | Machine Learning | Data Science | Python
 
